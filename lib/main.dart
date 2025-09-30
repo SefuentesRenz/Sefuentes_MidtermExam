@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'dart:ui';
+import 'widgets/weather_widget.dart';
 
 void main() {
   runApp(const PortfolioApp());
@@ -681,6 +682,9 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
             ],
           ),
         ),
+        const SizedBox(height: 20),
+        // Weather Widget Integration
+        const WeatherWidget(),
       ],
     );
   }
